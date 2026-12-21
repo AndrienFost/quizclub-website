@@ -8,6 +8,10 @@ Gemaakt door quizclub De Slimme Uil, voor onze quizavond van december. We gebrui
 - De tabellen worden lichtblauw.
 - De groene en de rode rijen blijven zoals ze zijn.
 
+## Compatibiliteit
+
+Dit is een optioneel thema. De huidige hoofdapp serveert alleen `/style.css`; het winterthema werkt dus niet door alleen `winter.css` te kopiëren. De stappen hieronder vereisen ook aanpassingen aan `app.js` om de stylesheet te koppelen en via `/winter.css` aan te bieden.
+
 ## Installeren
 
 1. Kopieer `winter.css` naar de map `public/`.
