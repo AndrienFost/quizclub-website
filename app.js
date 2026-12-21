@@ -60,6 +60,14 @@ function gemiddelde(lijst) {
   return s / lijst.length;
 }
 
+function gemiddeldeRonde(lijst, ronde) {
+  let s = 0;
+  for (let i = 0; i < lijst.length; i++) {
+    s += lijst[i][ronde];
+  }
+  return (s / lijst.length).toFixed(1);
+}
+
 function doStuff(a) {
   let tmp = [];
   for (let i = 0; i < a.length; i++) {
@@ -112,6 +120,9 @@ const server = http.createServer(function (req, res) {
     html += '<p class="winnaar">Winnaar: ' + w.naam + ' (' + getTot(w) + ')</p>';
     html += '<p>Geslaagd: ' + geslaagd + ' van ' + data.length + '</p>';
     html += '<p>Gemiddelde: ' + gemiddelde(data) + '</p>';
+    html += '<h2>Gemiddelde per ronde</h2>';
+    html += '<p>Ronde 1: ' + gemiddeldeRonde(data, 'r1') + '</p>';
+    html += '<p>Ronde 2: ' + gemiddeldeRonde(data, 'r2') + '</p>';
     // confetti voor de winnaar!!
     html += '<script src="/lib/confetti.js"></script><script>feestregen();</script>';
     html += voet();
